@@ -1,0 +1,2 @@
+### 2018-12-06
+Jag bestämde mig för vilken slags sida jag ville skapa (jul-sötsaks-recept) och började skissa min layout till de olika sidorna. Jag försökte hitta lite inspiration från nätet för att se hur recept-sidor ofta var uppbygga gällande layout och tyckte jag fick till det ganska bra. Mina skisser blev lite kladdiga dock kanske och visste inte riktigt hur jag skulle visa mina transitions och sånt. Nästa gång ska jag börja med grid-layouten tror jag. 
