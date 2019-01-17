@@ -1,3 +1,6 @@
+### 2019-01-17
+Har ändrat storlek på några bilder i photoshop så det är rätt antal pixlar och sedan lagt in dem. Har även satt nav som fixed för att den ska hänga med när man skrollar. Har även länkat ihop några av mina sidor. Jag har problem med att lista ut hur man ska få underrubrikerna att försvinna och poppa upp när man klickar på rubriker. 
+
 ### 2019-01-10
 Jag har inte börjat länka mina index än. Har börjat på grid på första sidan. Tycker det är lite ovant med stasis samt att använda grid-template-area. Försökte mig på hur man gjorde alla boxarna som ska ha samma layout och kunna redigera de samtidigt, beslutade att använda id. Nästa gång ska jag justera grid:en lite och fixa headern. 
 
