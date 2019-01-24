@@ -1,5 +1,8 @@
+### 2019-01-24
+Jag har gjort 3 nya sidor med recept. Det var inte jätte krångligt eftersom alla har samma layout. Har även bytt font på texten eftersom den såg lite tråkig ut. Har länkat hemsidan med alla recept jag lagt in så om man trycker på en av bilderna bredvid beskrivningen kommer man till det receptet. Har tyvärr upptäckt att jag inte sparat alla bilder jag redigerat i photoshop i psd-format utan jpg. Ska börja göra det från och med nu. Innan jag lämnar in den ska jag fixa nav om jag hinner och se om jag kan göra det till en dropdown-meny för underrubrikerna eftersom det blir snyggare. Det går an nu när jag har såpass få men skulle jag lägga till några fler skulle det vara jobbigt att hitta. 
+
 ### 2019-01-17
-Har ändrat storlek på några bilder i photoshop så det är rätt antal pixlar och sedan lagt in dem. Har även satt nav som fixed för att den ska hänga med när man skrollar. Har även länkat ihop några av mina sidor. Jag har problem med att lista ut hur man ska få underrubrikerna att försvinna och poppa upp när man klickar på rubriker. 
+Har ändrat storlek på några bilder i photoshop så det är rätt antal pixlar och sedan lagt in dem. Har även satt nav som fixed för att den ska hänga med när man skrollar. Har även länkat ihop några av mina sidor. Jag har lagt till en border runt mina ingredienser + steg för att det blev visuellt snyggare. Jag har problem med att lista ut hur man ska få underrubrikerna att försvinna och poppa upp när man klickar på rubriker. 
 
 ### 2019-01-10
 Jag har inte börjat länka mina index än. Har börjat på grid på första sidan. Tycker det är lite ovant med stasis samt att använda grid-template-area. Försökte mig på hur man gjorde alla boxarna som ska ha samma layout och kunna redigera de samtidigt, beslutade att använda id. Nästa gång ska jag justera grid:en lite och fixa headern. 
